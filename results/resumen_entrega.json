@@ -1,0 +1,12 @@
+{
+  "pedidos": 2200000,
+  "lineas": 3300218,
+  "venta_neta_mxn": 461607127.49999905,
+  "modelo_operativo": "Random Forest",
+  "informe": "docs/Informe_Tecnico_Little_Caesars_BigData.pdf",
+  "pendientes": [
+    "Publicar repositorio GitHub",
+    "Grabar video de 10 minutos",
+    "Completar integrantes si corresponde"
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "prueba": "Volumen pedidos",
+    "correcto": true
+  },
+  {
+    "prueba": "Volumen detalle_pedidos",
+    "correcto": true
+  },
+  {
+    "prueba": "Controles ETL completos",
+    "correcto": true
+  },
+  {
+    "prueba": "Pedidos de dashboard conciliados",
+    "correcto": true
+  },
+  {
+    "prueba": "Venta neta cabecera y detalle conciliada",
+    "correcto": true
+  },
+  {
+    "prueba": "Unidades del dashboard conciliadas",
+    "correcto": true
+  },
+  {
+    "prueba": "Panel completo con ceros",
+    "correcto": true
+  },
+  {
+    "prueba": "Clave única del panel",
+    "correcto": true
+  },
+  {
+    "prueba": "Ventana causal S01/P01/lag1",
+    "correcto": true
+  },
+  {
+    "prueba": "Ventana causal S01/P01/lag7",
+    "correcto": true
+  },
+  {
+    "prueba": "Ventana causal S01/P01/media7",
+    "correcto": true
+  },
+  {
+    "prueba": "Ventana causal S01/P01/media28",
+    "correcto": true
+  },
+  {
+    "prueba": "Ventana causal S20/P40/lag1",
+    "correcto": true
+  },
+  {
+    "prueba": "Ventana causal S20/P40/lag7",
+    "correcto": true
+  },
+  {
+    "prueba": "Ventana causal S20/P40/media7",
+    "correcto": true
+  },
+  {
+    "prueba": "Ventana causal S20/P40/media28",
+    "correcto": true
+  },
+  {
+    "prueba": "Tamaño de prueba",
+    "correcto": true
+  },
+  {
+    "prueba": "Métricas reproducidas random_forest",
+    "correcto": true
+  },
+  {
+    "prueba": "Métricas reproducidas baseline_semanal",
+    "correcto": true
+  },
+  {
+    "prueba": "Pronóstico completo",
+    "correcto": true
+  },
+  {
+    "prueba": "Futuro posterior al conjunto de prueba",
+    "correcto": true
+  }
+]

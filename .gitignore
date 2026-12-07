@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.sparkStaging/
+spark-warehouse/
+metastore_db/
+derby.log
+data/raw/
+data/curated/
+data/gold/
+models/
+results/*.log
+*.zip
+respaldos/

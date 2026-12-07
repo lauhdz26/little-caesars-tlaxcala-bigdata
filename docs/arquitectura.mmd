@@ -1,0 +1,11 @@
+flowchart TD
+ A["Catálogo y perfil previo"] --> B["Generador reproducible por mes"]
+ B --> C["Parquet de entrada: pedidos y detalle"]
+ C --> D["Spark SQL: validación y transformación"]
+ D --> E["Parquet depurado y agregados"]
+ E --> F["Spark MLlib: demanda diaria"]
+ F --> G["Métricas y predicciones en Parquet"]
+ E --> H["Dashboard Streamlit reutilizado"]
+ G --> H
+ E --> I["Informe técnico reproducible"]
+ G --> I

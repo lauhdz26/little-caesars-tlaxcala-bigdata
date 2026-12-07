@@ -1,0 +1,174 @@
+[
+  {
+    "prueba": "30 días para todas las series",
+    "correcto": true
+  },
+  {
+    "prueba": "Claves futuras únicas",
+    "correcto": true
+  },
+  {
+    "prueba": "Predicciones finitas y no negativas",
+    "correcto": true
+  },
+  {
+    "prueba": "Fechas posteriores al historial",
+    "correcto": true
+  },
+  {
+    "prueba": "Prueba posterior al entrenamiento",
+    "correcto": true
+  },
+  {
+    "prueba": "Todas las ventanas de prueba completas",
+    "correcto": true
+  },
+  {
+    "prueba": "Equivalencia numérica con Spark",
+    "correcto": true
+  },
+  {
+    "prueba": "Primer día reproduce pronóstico anterior",
+    "correcto": true
+  },
+  {
+    "prueba": "Métricas reproducidas para todos los días de 1 a 30",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 1 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 2 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 3 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 4 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 5 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 6 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 7 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 8 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 9 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 10 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 11 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 12 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 13 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 14 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 15 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 16 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 17 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 18 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 19 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 20 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 21 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 22 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 23 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 24 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 25 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 26 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 27 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 28 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 29 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Selección de 30 días completa",
+    "correcto": true
+  },
+  {
+    "prueba": "Recursión usa estimaciones anteriores",
+    "correcto": true
+  },
+  {
+    "prueba": "Divisiones categóricas conservadas",
+    "correcto": true
+  },
+  {
+    "prueba": "Cambiar observados futuros no cambia pronóstico",
+    "correcto": true
+  },
+  {
+    "prueba": "Baseline sólo repite última semana conocida",
+    "correcto": true
+  }
+]

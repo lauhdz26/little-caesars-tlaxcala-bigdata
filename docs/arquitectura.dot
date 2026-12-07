@@ -1,0 +1,13 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",pad="0.2",nodesep="0.25",ranksep="0.3"];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=11,fillcolor="#FFF0E3",color="#E76F16",margin="0.15,0.10"];
+ edge [color="#666666",arrowsize=.7];
+ A [label="Catálogo y perfil del caso anterior\nSemilla fija y generación por mes"];
+ B [label="Entrada Parquet / Snappy\nPedidos y detalle por año y mes"];
+ C [label="Spark SQL\nValidación, cruces y agregaciones"];
+ D [label="Parquet depurado y tablas Gold\nVentas, demanda e inventario"];
+ E [label="Spark MLlib\nRandom Forest y baseline semanal"];
+ F [label="Streamlit reutilizado\nVentas, inventario y predicciones"];
+ G [label="Informe y evidencias\nMétricas y manifiestos"];
+ A -> B -> C -> D;D -> E;D -> F;E -> F;D -> G;E -> G;
+}

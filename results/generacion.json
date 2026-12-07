@@ -1,0 +1,27 @@
+{
+  "pedidos": 2200000,
+  "detalle_pedidos": 3300218,
+  "productos": 40,
+  "sucursales": 20,
+  "fecha_min": "2024-11-01",
+  "fecha_max": "2026-10-31",
+  "dias": 730,
+  "semilla": 20261206,
+  "origen": "simulado",
+  "segundos_generacion": 4.92,
+  "bytes_raw_parquet": 52584657,
+  "supuestos": {
+    "comision_app": 0.22,
+    "descuento_promocion": 0.1,
+    "fin_de_semana_factor": 3.0,
+    "variacion_demanda_diaria_lognormal_sigma": 0.08,
+    "precios": "constantes del catálogo de referencia",
+    "ticket_objetivo_mxn": 210.07449214545457,
+    "probabilidades_cantidad": [
+      0.9475053428916775,
+      0.04249465710832247,
+      0.01
+    ],
+    "pedidos_diarios_por_sucursal_esperados": 150.68493150684932
+  }
+}

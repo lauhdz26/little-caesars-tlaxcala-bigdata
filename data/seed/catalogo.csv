@@ -1,0 +1,41 @@
+﻿producto_id,producto,categoria,precio_base_mostrador_mxn,precio_base_app_mxn,costo_directo_unitario_simulado_mxn
+P01,Pepperoni,Pizzas,109.00,139.00,61.72
+P02,Queso,Pizzas,109.00,129.00,48.76
+P03,Extra! Extra!,Pizzas,129.00,169.00,63.52
+P04,Hula Hawaiian,Pizzas,179.00,209.00,64.17
+P05,3 Meat Treat,Pizzas,179.00,209.00,75.02
+P06,Ultimate Supreme,Pizzas,179.00,209.00,71.89
+P07,Veggie,Pizzas,169.00,209.00,58.12
+P08,Deep! Deep! Dish!,Pizzas,179.00,199.00,71.44
+P09,Dúo Dúo Carnívora,Pizzas,149.00,179.00,70.88
+P10,Super Cheese Pepperoni,Pizzas,179.00,209.00,77.01
+P11,Super Cheese Cheese,Pizzas,169.00,199.00,63.24
+P12,Super Cheese Hula Hawaiian,Pizzas,209.00,249.00,79.38
+P13,Super Cheese 3 Meat Treat,Pizzas,209.00,249.00,90.31
+P14,Super Cheese Ultimate Supreme,Pizzas,209.00,249.00,87.29
+P15,Super Cheese Veggie,Pizzas,199.00,249.00,72.86
+P16,Crazy Bread,Complementos y salsas,42.00,55.00,15.89
+P17,Crazy Sauce,Complementos y salsas,20.00,25.00,4.72
+P18,Italian Cheese Bread,Complementos y salsas,79.00,95.00,28.38
+P19,Cheese Bread Bandera,Complementos y salsas,99.00,119.00,37.05
+P20,Crazy Puffs Pepperoni,Complementos y salsas,49.00,69.00,26.50
+P21,Crazy Puffs Hula Hawaiian,Complementos y salsas,49.00,69.00,24.90
+P22,Caesar Boneless BBQ,Complementos y salsas,99.00,139.00,32.32
+P23,Caesar Boneless Buffalo,Complementos y salsas,99.00,139.00,32.68
+P24,Caesar Boneless Spicy BBQ,Complementos y salsas,99.00,139.00,32.60
+P25,Dip Cheesy Jalapeño,Complementos y salsas,15.00,20.00,4.00
+P26,Buffalo Dip,Complementos y salsas,15.00,20.00,3.68
+P27,Refresco 2 L,Bebidas,48.00,62.00,24.00
+P28,Mirinda 1.5 L,Bebidas,38.00,51.00,18.00
+P29,Crazy Combo,Combos y paquetes,55.00,69.00,20.61
+P30,Hazlo Combo,Combos y paquetes,89.00,109.00,44.61
+P31,Comida Completa,Combos y paquetes,189.00,229.00,106.33
+P32,Paquete Fiesta,Combos y paquetes,289.00,349.00,155.08
+P33,Paquete Especialidad,Combos y paquetes,239.00,279.00,108.78
+P34,Paquete Super Cheese,Combos y paquetes,239.00,269.00,116.90
+P35,Combo Pizzamanía,Combos y paquetes,329.00,385.00,148.89
+P36,Trío Especialidades,Combos y paquetes,499.00,589.00,211.07
+P37,Combo Extra! Extra! Naranja,Combos y paquetes,189.00,219.00,97.41
+P38,Combo Crazy Puffs,Combos y paquetes,149.00,189.00,88.21
+P39,Combo Dúo Carnívora con Cheese Bread,Combos y paquetes,239.00,289.00,107.92
+P40,Combo Dúo Carnívora con Crazy Puffs,Combos y paquetes,189.00,229.00,95.78

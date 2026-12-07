@@ -1,0 +1,9 @@
+.venv
+__pycache__
+.git
+data/raw
+data/curated
+data/gold
+models
+results/*.log
+*.zip

@@ -1,0 +1,54 @@
+{
+  "spark_version": "3.5.3",
+  "master": "local[4]",
+  "pedidos": 2200000,
+  "desde": "2024-11-01",
+  "hasta": "2026-10-31",
+  "lineas": 3300218,
+  "unidades": 3506689,
+  "venta_neta_mxn": 461607127.4995527,
+  "inventario_filas": 306600,
+  "pruebas": [
+    {
+      "prueba": "IDs de pedidos",
+      "resultado": "2,200,000 filas; 2,200,000 únicos; 0 nulos",
+      "correcto": true
+    },
+    {
+      "prueba": "Pedido y detalle",
+      "resultado": "sin contraparte: 0; error máximo: 0.0 centavos",
+      "correcto": true
+    },
+    {
+      "prueba": "Cantidad y precio por línea",
+      "resultado": "0",
+      "correcto": true
+    },
+    {
+      "prueba": "Productos desconocidos",
+      "resultado": "0",
+      "correcto": true
+    },
+    {
+      "prueba": "Subtotal menos descuento",
+      "resultado": "0",
+      "correcto": true
+    },
+    {
+      "prueba": "Balance inventario",
+      "resultado": "error máximo 0.00000000",
+      "correcto": true
+    },
+    {
+      "prueba": "Continuidad inventario",
+      "resultado": "error máximo 0.00000000",
+      "correcto": true
+    }
+  ],
+  "segundos_etl": 51.12,
+  "bytes_parquet_por_capa": {
+    "raw": 52584657,
+    "curated": 97016296,
+    "gold": 17794367
+  }
+}

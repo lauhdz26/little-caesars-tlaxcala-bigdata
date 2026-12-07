@@ -1,0 +1,46 @@
+[
+  {
+    "prueba": "20 municipios con ID y nombre únicos",
+    "correcto": true
+  },
+  {
+    "prueba": "Dimensión Parquet coincide con municipios",
+    "correcto": true
+  },
+  {
+    "prueba": "Nombres consistentes en ventas",
+    "correcto": true
+  },
+  {
+    "prueba": "Nombres consistentes en productos",
+    "correcto": true
+  },
+  {
+    "prueba": "Nombres consistentes en dias",
+    "correcto": true
+  },
+  {
+    "prueba": "Nombres consistentes en productos_hora",
+    "correcto": true
+  },
+  {
+    "prueba": "Nombres consistentes en inventario",
+    "correcto": true
+  },
+  {
+    "prueba": "2.2 millones de pedidos y 730 días",
+    "correcto": true
+  },
+  {
+    "prueba": "Frecuencia diaria equivalente al escenario previo",
+    "correcto": true
+  },
+  {
+    "prueba": "Ticket dentro del 3% del escenario previo",
+    "correcto": true
+  },
+  {
+    "prueba": "Controles de calibración correctos",
+    "correcto": true
+  }
+]

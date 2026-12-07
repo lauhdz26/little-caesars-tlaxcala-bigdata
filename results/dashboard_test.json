@@ -1,0 +1,51 @@
+{
+  "campo_numerico_1_a_30": [
+    {
+      "dias": 1,
+      "filas": 1,
+      "correcto": true
+    },
+    {
+      "dias": 2,
+      "filas": 2,
+      "correcto": true
+    },
+    {
+      "dias": 3,
+      "filas": 3,
+      "correcto": true
+    },
+    {
+      "dias": 4,
+      "filas": 4,
+      "correcto": true
+    },
+    {
+      "dias": 5,
+      "filas": 5,
+      "correcto": true
+    },
+    {
+      "dias": 7,
+      "filas": 7,
+      "correcto": true
+    },
+    {
+      "dias": 14,
+      "filas": 14,
+      "correcto": true
+    },
+    {
+      "dias": 23,
+      "filas": 23,
+      "correcto": true
+    },
+    {
+      "dias": 30,
+      "filas": 30,
+      "correcto": true
+    }
+  ],
+  "cambio_municipio_producto": true,
+  "sin_excepciones": true
+}

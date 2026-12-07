@@ -1,0 +1,69 @@
+{
+  "objetivo": "unidades diarias por sucursal y producto (SKU); combos son un SKU",
+  "horizonte": "un día; prueba con actualización diaria del historial observado",
+  "entrenamiento_inicial": [
+    "2024-11-29",
+    "2026-06-30"
+  ],
+  "validacion": [
+    "2026-07-01",
+    "2026-08-31"
+  ],
+  "prueba": [
+    "2026-09-01",
+    "2026-10-31"
+  ],
+  "reentrenamiento_final": "hasta 2026-08-31, sin usar objetivos de prueba",
+  "filas_entrenamiento_inicial": 463200,
+  "candidatos_validacion": [
+    {
+      "maxDepth": 8,
+      "numTrees": 32,
+      "MAE": 1.8080001090208204,
+      "RMSE": 3.1826178835612615,
+      "n": 49600
+    },
+    {
+      "maxDepth": 12,
+      "numTrees": 32,
+      "MAE": 1.733447597345596,
+      "RMSE": 3.0452117681583264,
+      "n": 49600
+    }
+  ],
+  "baseline_validacion": {
+    "MAE": 2.342741935483871,
+    "RMSE": 4.232582906986717,
+    "n": 49600
+  },
+  "profundidad_elegida": 12,
+  "modelo_operativo_elegido_en_validacion": "Random Forest",
+  "prueba_random_forest": {
+    "MAE": 1.8274296395557341,
+    "RMSE": 3.2872509970002564,
+    "n": 48800
+  },
+  "prueba_baseline_semanal": {
+    "MAE": 2.484549180327869,
+    "RMSE": 4.540153279711896,
+    "n": 48800
+  },
+  "mejora_RMSE_rf_vs_baseline_pct": 27.596034880812333,
+  "importancia_variables": {
+    "sucursal_idx": 0.013833113833475406,
+    "producto_idx": 0.09056786828519894,
+    "dow_sin": 0.04035448647622829,
+    "dow_cos": 0.0638139499234044,
+    "year_sin": 0.0010558743811485908,
+    "year_cos": 0.0030215802256580585,
+    "t": 0.001381538669924445,
+    "promocion": 0.0021511248775516957,
+    "lag1": 0.11641801248958182,
+    "lag7": 0.4294420308330883,
+    "media7": 0.13383945930199614,
+    "media28": 0.10412096070274385
+  },
+  "fecha_pronostico": "2026-11-01",
+  "segundos_modelo": 106.49,
+  "limitacion": "Datos sintéticos; no demuestra precisión en sucursales reales. No es un pronóstico de 61 días emitido de una sola vez."
+}

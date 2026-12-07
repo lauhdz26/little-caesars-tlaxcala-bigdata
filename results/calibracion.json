@@ -1,0 +1,188 @@
+{
+  "origen": "Comparación con el caso académico anterior, también simulado. No es una validación comercial real.",
+  "referencia_pedidos": 550000,
+  "referencia_sucursales": 10,
+  "referencia_dias": 365,
+  "referencia_pedidos_sucursal_dia": 150.68493150684932,
+  "referencia_ticket_promedio_mxn": 210.07449214545457,
+  "escenario_anterior_10M_pedidos_sucursal_dia": 684.931506849315,
+  "nuevo_pedidos": 2200000,
+  "nuevo_sucursales": 20,
+  "nuevo_dias": 730,
+  "nuevo_pedidos_sucursal_dia": 150.68493150684932,
+  "nuevo_ticket_promedio_mxn": 209.82142159090867,
+  "variacion_ticket_pct": -0.12046705526279622,
+  "nuevo_pedidos_dia_sucursal_p50": 106.0,
+  "nuevo_pedidos_dia_sucursal_p95": 349.0,
+  "nuevo_pedidos_dia_sucursal_max": 643,
+  "pedidos_promedio_dia_laborable": 95.7985604606526,
+  "pedidos_promedio_dia_fin_semana": 287.50693779904304,
+  "controles": {
+    "pedidos_objetivo": true,
+    "veinte_municipios_distintos": true,
+    "frecuencia_diaria_cercana_al_caso_previo": true,
+    "ticket_cercano_al_caso_previo": true
+  },
+  "por_municipio": [
+    {
+      "sucursal_id": "S01",
+      "sucursal": "Tlaxcala",
+      "pedidos": 143205,
+      "venta_neta_mxn": 29962561.599999897,
+      "pedidos_promedio_dia": 196.17123287671234,
+      "ticket_promedio_mxn": 209.22845990014244
+    },
+    {
+      "sucursal_id": "S02",
+      "sucursal": "Apetatitlán de Antonio Carvajal",
+      "pedidos": 98466,
+      "venta_neta_mxn": 20633144.99999997,
+      "pedidos_promedio_dia": 134.8849315068493,
+      "ticket_promedio_mxn": 209.54588385838736
+    },
+    {
+      "sucursal_id": "S03",
+      "sucursal": "Chiautempan",
+      "pedidos": 138252,
+      "venta_neta_mxn": 29079057.999999914,
+      "pedidos_promedio_dia": 189.38630136986302,
+      "ticket_promedio_mxn": 210.33372392442723
+    },
+    {
+      "sucursal_id": "S04",
+      "sucursal": "Apizaco",
+      "pedidos": 155030,
+      "venta_neta_mxn": 32527365.699999887,
+      "pedidos_promedio_dia": 212.36986301369862,
+      "ticket_promedio_mxn": 209.81336322002122
+    },
+    {
+      "sucursal_id": "S05",
+      "sucursal": "Yauhquemehcan",
+      "pedidos": 109575,
+      "venta_neta_mxn": 23051919.299999952,
+      "pedidos_promedio_dia": 150.1027397260274,
+      "ticket_promedio_mxn": 210.37571800136848
+    },
+    {
+      "sucursal_id": "S06",
+      "sucursal": "Huamantla",
+      "pedidos": 132256,
+      "venta_neta_mxn": 27699844.399999917,
+      "pedidos_promedio_dia": 181.17260273972602,
+      "ticket_promedio_mxn": 209.44111722719512
+    },
+    {
+      "sucursal_id": "S07",
+      "sucursal": "Zacatelco",
+      "pedidos": 119688,
+      "venta_neta_mxn": 25108634.99999994,
+      "pedidos_promedio_dia": 163.95616438356166,
+      "ticket_promedio_mxn": 209.7840635652692
+    },
+    {
+      "sucursal_id": "S08",
+      "sucursal": "San Pablo del Monte",
+      "pedidos": 126141,
+      "venta_neta_mxn": 26409741.59999993,
+      "pedidos_promedio_dia": 172.7958904109589,
+      "ticket_promedio_mxn": 209.36683235426966
+    },
+    {
+      "sucursal_id": "S09",
+      "sucursal": "Calpulalpan",
+      "pedidos": 120460,
+      "venta_neta_mxn": 25245551.699999936,
+      "pedidos_promedio_dia": 165.013698630137,
+      "ticket_promedio_mxn": 209.57622198240026
+    },
+    {
+      "sucursal_id": "S10",
+      "sucursal": "Tlaxco",
+      "pedidos": 108967,
+      "venta_neta_mxn": 22886028.799999952,
+      "pedidos_promedio_dia": 149.26986301369863,
+      "ticket_promedio_mxn": 210.02715317481395
+    },
+    {
+      "sucursal_id": "S11",
+      "sucursal": "Contla de Juan Cuamatzi",
+      "pedidos": 104976,
+      "venta_neta_mxn": 22039399.199999962,
+      "pedidos_promedio_dia": 143.8027397260274,
+      "ticket_promedio_mxn": 209.94702789208927
+    },
+    {
+      "sucursal_id": "S12",
+      "sucursal": "Papalotla de Xicohténcatl",
+      "pedidos": 109704,
+      "venta_neta_mxn": 23143717.599999953,
+      "pedidos_promedio_dia": 150.27945205479452,
+      "ticket_promedio_mxn": 210.96512068839743
+    },
+    {
+      "sucursal_id": "S13",
+      "sucursal": "Tetla de la Solidaridad",
+      "pedidos": 98611,
+      "venta_neta_mxn": 20665188.99999997,
+      "pedidos_promedio_dia": 135.08356164383562,
+      "ticket_promedio_mxn": 209.5627161270038
+    },
+    {
+      "sucursal_id": "S14",
+      "sucursal": "Santa Cruz Tlaxcala",
+      "pedidos": 93475,
+      "venta_neta_mxn": 19643904.79999998,
+      "pedidos_promedio_dia": 128.04794520547946,
+      "ticket_promedio_mxn": 210.15142872425758
+    },
+    {
+      "sucursal_id": "S15",
+      "sucursal": "Panotla",
+      "pedidos": 88392,
+      "venta_neta_mxn": 18533948.799999982,
+      "pedidos_promedio_dia": 121.08493150684932,
+      "ticket_promedio_mxn": 209.67902977645016
+    },
+    {
+      "sucursal_id": "S16",
+      "sucursal": "Totolac",
+      "pedidos": 88824,
+      "venta_neta_mxn": 18683751.99999998,
+      "pedidos_promedio_dia": 121.67671232876712,
+      "ticket_promedio_mxn": 210.3457624065566
+    },
+    {
+      "sucursal_id": "S17",
+      "sucursal": "Teolocholco",
+      "pedidos": 87848,
+      "venta_neta_mxn": 18394162.599999983,
+      "pedidos_promedio_dia": 120.33972602739726,
+      "ticket_promedio_mxn": 209.38624214552388
+    },
+    {
+      "sucursal_id": "S18",
+      "sucursal": "Ixtacuixtla de Mariano Matamoros",
+      "pedidos": 99486,
+      "venta_neta_mxn": 20901695.599999968,
+      "pedidos_promedio_dia": 136.2821917808219,
+      "ticket_promedio_mxn": 210.0968538286791
+    },
+    {
+      "sucursal_id": "S19",
+      "sucursal": "Nanacamilpa de Mariano Arista",
+      "pedidos": 88307,
+      "venta_neta_mxn": 18489572.49999998,
+      "pedidos_promedio_dia": 120.96849315068494,
+      "ticket_promedio_mxn": 209.37833354094218
+    },
+    {
+      "sucursal_id": "S20",
+      "sucursal": "Natívitas",
+      "pedidos": 88337,
+      "venta_neta_mxn": 18507934.299999982,
+      "pedidos_promedio_dia": 121.0095890410959,
+      "ticket_promedio_mxn": 209.5150876756057
+    }
+  ]
+}
